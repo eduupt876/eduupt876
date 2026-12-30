@@ -6,8 +6,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/eduupt876/Nikegapps_with_all_addons"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-nikegapps-with-all-addons-dark.svg"><img src="assets/project-nikegapps-with-all-addons-light.svg" width="49%" alt="Nikegapps_with_all_addons"></picture></a>&nbsp;<a href="https://github.com/eduupt876/eduupt876"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-eduupt876-dark.svg"><img src="assets/project-eduupt876-light.svg" width="49%" alt="eduupt876"></picture></a>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
