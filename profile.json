@@ -8,11 +8,11 @@
   "iconFill": true,
   "order": [
     "hero",
-    "stats",
     "socials",
     "about",
     "stack",
     "projects",
+    "stats",
     "streak",
     "wave",
     "buttons"
@@ -113,15 +113,11 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/"
+        "url": "t.me/eduu3476"
       },
       {
         "icon": "brand:discord",
-        "url": "https://discord.com/"
-      },
-      {
-        "icon": "brand:x",
-        "url": "https://x.com/"
+        "url": "https://discord.gg/z3VfPNzp"
       }
     ],
     "variant": "chip",
@@ -133,7 +129,7 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "Infojobs.com",
+        "url": "https://www.infojobs.net/",
         "style": "filled"
       },
       {
@@ -142,6 +138,7 @@
         "url": "",
         "style": "tonal"
       }
-    ]
+    ],
+    "card": false
   }
 }
